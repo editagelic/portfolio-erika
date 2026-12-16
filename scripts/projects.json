@@ -1,0 +1,433 @@
+[
+  {
+    "slug": "m-student",
+    "title": "m-student",
+    "category": "UX/UI Design · Mobile Banking",
+    "home": "Student services in the Zagrebačka banka mobile app: meal subsidies, payments and parking, organised into clear, task-focused flows.",
+    "summary": "m-student brings everyday student services into the Zagrebačka banka mobile app. The showcased screens cover Menza (meal subsidies), IziPay (payments) and m-parking, designed within the bank's existing design system.",
+    "cover": {
+      "src": "assets/images/m-student/menza.webp"
+    },
+    "hero_image": "assets/images/m-student/menza.webp",
+    "info": [
+      [
+        "Project type",
+        "Mobile banking"
+      ],
+      [
+        "Platform",
+        "Mobile application"
+      ],
+      [
+        "Design focus",
+        "UX/UI design"
+      ],
+      [
+        "Company",
+        "Zagrebačka banka"
+      ],
+      [
+        "Year",
+        "2026"
+      ]
+    ],
+    "challenge": [
+      "Each service follows its own logic: Menza revolves around balances and limits, IziPay around choosing an account and a recipient, and m-parking around location, zone and ticket type. The challenge was to bring three different features together into a consistent experience, with a clear overview of key information and an understandable sequence of steps.",
+      "I worked on these flows using the bank's existing components and patterns, together with the product and development team. In Menza, the remaining subsidy, today's spending against the daily limit and the entitlement level sit at the top, with transactions in a separate tab and the QR code one tap away. IziPay keeps the payment in one form, from account to recipient to amount, followed by a confirmation screen that repeats every detail. In m-parking, the vehicle and active ticket stay visible at the top, and ticket types are compared in a single list with zone and price.",
+      "Working inside an established design system showed me how much consistency matters: reusing the same inputs, lists and buttons makes each new feature feel familiar from the first use."
+    ],
+    "process": [],
+    "gallery": [
+      {
+        "src": "assets/images/m-student/menza-qr.webp",
+        "alt": "Menza: meal subsidy overview, transaction history and QR code"
+      },
+      {
+        "src": "assets/images/m-student/izipay.webp",
+        "alt": "IziPay: payment form, contact selection and payment confirmation"
+      },
+      {
+        "src": "assets/images/m-student/parking.webp",
+        "alt": "Parking: parking overview, ticket selection and active tickets"
+      }
+    ]
+  },
+  {
+    "slug": "cycling-school",
+    "title": "Škola biciklizma Zagreb",
+    "category": "UX/UI Design · Website Redesign",
+    "home": "Restructuring a content-heavy WordPress website so programmes, prices and membership are easy to find on any screen.",
+    "summary": "A redesign of the Škola biciklizma Zagreb website, focused on clearer information architecture, simpler navigation and easier access to programmes, prices and membership.",
+    "hero_image": "assets/images/cycling-school/cover.webp",
+    "info": [
+      [
+        "My role",
+        "UX/UI design"
+      ],
+      [
+        "Project type",
+        "Website redesign"
+      ],
+      [
+        "Platform",
+        "Web, desktop and mobile"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/cycling-school/home-desktop.webp",
+        "alt": "Homepage with open sign-ups"
+      },
+      {
+        "src": "assets/images/cycling-school/signup-mobile.webp",
+        "alt": "Homepage and sign-up form on mobile"
+      },
+      {
+        "src": "assets/images/cycling-school/news-desktop.webp",
+        "alt": "News page"
+      },
+      {
+        "src": "assets/images/cycling-school/news-mobile.webp",
+        "alt": "News and article on mobile"
+      },
+      {
+        "src": "assets/images/cycling-school/article.webp",
+        "alt": "Blog post"
+      },
+      {
+        "src": "assets/images/cycling-school/gallery.webp",
+        "alt": "Photo gallery in a blog post"
+      },
+      {
+        "src": "assets/images/cycling-school/calendar.webp",
+        "alt": "Race calendar"
+      },
+      {
+        "src": "assets/images/cycling-school/style-guide.webp",
+        "alt": "Škola biciklizma Zagreb style guide"
+      }
+    ],
+    "challenge": [
+      "The existing WordPress template mixed news, programmes, training details and sign-up forms on long, dense pages. Visitors looking for a programme, its price or how to join had to scroll through unrelated content, and the most important action, signing up, was easy to miss.",
+      "I started by reviewing the existing pages and grouping content by what visitors come to find. Wireframes set a clear order of sections for each key page before any visual design: programmes and prices first, membership highlighted, and sign-up forms placed right after the information they relate to. A consistent navigation and footer, a stronger visual hierarchy and layouts adapted for mobile tie the pages together.",
+      "The project confirmed that many usability problems on content-heavy sites are structural: once the content is in the right order, the visual design has far less to fix."
+    ],
+    "cover": {
+      "src": "assets/images/cycling-school/cover.webp"
+    },
+    "process": [
+      {
+        "title": "The existing website",
+        "text": "The original pages: long, dense layouts where programmes, prices and sign-up compete with news and partner content.",
+        "columns": 4,
+        "images": [
+          {
+            "src": "assets/images/cycling-school/old-member.webp",
+            "caption": "Old site: Become a member"
+          },
+          {
+            "src": "assets/images/cycling-school/old-news.webp",
+            "caption": "Old site: News"
+          },
+          {
+            "src": "assets/images/cycling-school/old-coaching.webp",
+            "caption": "Old site: Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/old-article.webp",
+            "caption": "Old site: blog post"
+          }
+        ]
+      },
+      {
+        "title": "Wireframes",
+        "text": "Each key page restructured around a single purpose, with sections ordered by importance before any visual design.",
+        "columns": 3,
+        "images": [
+          {
+            "src": "assets/images/cycling-school/wf-home.webp",
+            "caption": "Homepage"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-member.webp",
+            "caption": "Become a member"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-coaching.webp",
+            "caption": "Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-news.webp",
+            "caption": "News"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-article.webp",
+            "caption": "Blog post"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "paperkarma",
+    "title": "PaperKarma",
+    "category": "UX/UI Design · Web Application",
+    "home": "A web service for stopping unwanted mail, with opt-out flows that adapt to each sender and a clear status for every request.",
+    "summary": "PaperKarma helps people stop unwanted physical mail. I redesigned how users create opt-out requests and follow their progress, on desktop and mobile.",
+    "hero_image": "assets/images/paperkarma/cover.webp",
+    "info": [
+      [
+        "My role",
+        "UX/UI design"
+      ],
+      [
+        "Project type",
+        "Web application"
+      ],
+      [
+        "Platform",
+        "Web app, desktop and mobile"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/paperkarma/requests-desktop.webp",
+        "alt": "Request list with status labels"
+      },
+      {
+        "src": "assets/images/paperkarma/requests-mobile.webp",
+        "alt": "Requests and status timeline on mobile"
+      },
+      {
+        "src": "assets/images/paperkarma/request-timeline.webp",
+        "alt": "Request detail with status timeline"
+      },
+      {
+        "src": "assets/images/paperkarma/opt-out-steps.webp",
+        "alt": "Opt-out flow in four steps"
+      },
+      {
+        "src": "assets/images/paperkarma/addresses.webp",
+        "alt": "Addresses and aliases"
+      },
+      {
+        "src": "assets/images/paperkarma/address-pricing-mobile.webp",
+        "alt": "Addresses and pricing on mobile"
+      },
+      {
+        "src": "assets/images/paperkarma/pricing.webp",
+        "alt": "Pricing plans"
+      }
+    ],
+    "challenge": [
+      "Opting out works differently for each sender: some require extra confirmations, some an organisation to be selected, others a special code. After submitting, users also need to know what is happening with their request. The challenge was to support all of these scenarios without making the simple cases complicated.",
+      "I mapped every flow first, from sign-in to account settings, and designed the opt-out as numbered steps that adapt to the sender type, so users only see the steps that apply to them. Each request shows its progress on a status timeline, from created and processed to sent and unsubscribed. Active and archived requests are kept apart, an empty state guides new users to their first request, and destructive actions such as archiving a request or removing a device ask for confirmation.",
+      "Designing for many scenarios taught me to start from the flow rather than the screen: once the logic was mapped, the interface could stay simple."
+    ],
+    "cover": {
+      "src": "assets/images/paperkarma/cover.webp"
+    },
+    "process": [
+      {
+        "title": "User flows and wireframes",
+        "text": "Connected low-fidelity screens covering every key flow, including the different opt-out scenarios.",
+        "columns": 1,
+        "images": [
+          {
+            "src": "assets/images/paperkarma/wf-login-requests.webp",
+            "caption": "Sign-in, registration and the request overview, including the empty state and archived requests"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-opt-out-flow.webp",
+            "caption": "New opt-out request: searching for a sender, choosing an address and the sender-specific steps"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-settings.webp",
+            "caption": "Settings: subscription plan, addresses, profile and aliases"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "native-jeeps",
+    "title": "Native Jeeps",
+    "category": "UX/UI Design · Booking Experience",
+    "home": "Redesigning a jeep tour booking flow, from comparing tours and choosing a time slot to a focused checkout.",
+    "summary": "A redesign of the Native Jeeps booking experience, covering tour discovery, date and time selection, vehicles and participants, and checkout, on desktop and mobile.",
+    "hero_image": "assets/images/native-jeeps/cover.webp",
+    "info": [
+      [
+        "My role",
+        "UX/UI design"
+      ],
+      [
+        "Project type",
+        "Booking experience"
+      ],
+      [
+        "Platform",
+        "Web, desktop and mobile"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/native-jeeps/tours-mobile.webp",
+        "alt": "Tour list and tour page on mobile"
+      },
+      {
+        "src": "assets/images/native-jeeps/tour-desktop.webp",
+        "alt": "Tour page with date, time slot and jeep selection"
+      },
+      {
+        "src": "assets/images/native-jeeps/booking-mobile.webp",
+        "alt": "Booking and date selection on mobile"
+      },
+      {
+        "src": "assets/images/native-jeeps/checkout.webp",
+        "alt": "Checkout without the main navigation"
+      },
+      {
+        "src": "assets/images/native-jeeps/checkout-mobile.webp",
+        "alt": "Checkout and billing details on mobile"
+      },
+      {
+        "src": "assets/images/native-jeeps/cart-coupon.webp",
+        "alt": "Cart with coupon states"
+      },
+      {
+        "src": "assets/images/native-jeeps/payment.webp",
+        "alt": "Payment method selection"
+      },
+      {
+        "src": "assets/images/native-jeeps/style-guide.webp",
+        "alt": "Native Jeeps style guide"
+      }
+    ],
+    "challenge": [
+      "Booking a tour involves several decisions in a row: which tour, which date and time, how many vehicles and people, and how to pay. Each step needed to be easy to understand, with the price and the next action always clear.",
+      "I analysed FareHarbor, an established booking system, and adopted the patterns that support decisions: tour cards with photo, price and duration for quick comparison, a tour page that brings reviews, gallery and key details together, and a calendar that reveals available time slots for the selected date. On the tour page, the booking panel stays in view while scrolling, vehicle and participant selection updates the total price, and the checkout drops the main navigation so the final step stays focused.",
+      "Studying a proven system before designing helped me separate the patterns that genuinely help people decide from those that only add noise."
+    ],
+    "cover": {
+      "src": "assets/images/native-jeeps/cover.webp"
+    },
+    "process": [
+      {
+        "title": "Analysing a comparable booking system",
+        "text": "FareHarbor screens annotated with the patterns worth adopting: tour cards, key details, reviews and date-based availability.",
+        "columns": 2,
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/research-cards.webp",
+            "caption": "FareHarbor: tour cards with photos make the offer quick to scan"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-tour.webp",
+            "caption": "FareHarbor: reviews, gallery, key information and calendar on one tour page"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-date.webp",
+            "caption": "FareHarbor: selecting a date reveals the available time slots"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-plan.webp",
+            "caption": "FareHarbor: number of people and a running price summary"
+          }
+        ]
+      },
+      {
+        "title": "Wireframes",
+        "text": "Low-fidelity desktop and mobile wireframes covering the full flow, from the tour list to checkout.",
+        "columns": 2,
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/wf-tours.webp",
+            "caption": "Tour list with photos, price and duration"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-booking.webp",
+            "caption": "Choosing a time slot and tour type"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-vehicles.webp",
+            "caption": "Number of vehicles, adults and children"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-checkout.webp",
+            "caption": "Checkout without the main navigation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zrnce",
+    "title": "Zrnce",
+    "category": "Visual Identity · Branding",
+    "home": "Visual identity for a coffee-to-go brand.",
+    "summary": "Zrnce is a visual identity for a coffee-to-go brand, applied across cups, print and social media.",
+    "hero_image": "assets/images/zrnce/cover.webp",
+    "info": [
+      [
+        "My role",
+        "Brand design"
+      ],
+      [
+        "Project type",
+        "Visual identity"
+      ],
+      [
+        "Applications",
+        "Packaging, print, social media"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/zrnce/cover.webp",
+        "alt": "Zrnce logo"
+      },
+      {
+        "src": "assets/images/zrnce/social.webp",
+        "alt": "Instagram posts and stories"
+      },
+      {
+        "src": "assets/images/zrnce/cups.webp",
+        "alt": "Cups for three flavours"
+      },
+      {
+        "src": "assets/images/zrnce/billboard-red.webp",
+        "alt": "Billboard campaign"
+      },
+      {
+        "src": "assets/images/zrnce/poster-blue.webp",
+        "alt": "Poster, caramel flavour"
+      },
+      {
+        "src": "assets/images/zrnce/billboard-green.webp",
+        "alt": "Billboard, chocolate flavour"
+      }
+    ],
+    "secondary": true,
+    "challenge": [
+      "The identity needed to be simple and recognisable, flexible enough for cups, posters, billboards and social media, with three flavours that are easy to tell apart.",
+      "I designed the logo, a coffee-bean pattern, the typography and a colour system with one colour per flavour, then applied them consistently across all materials."
+    ],
+    "cover": {
+      "src": "assets/images/zrnce/cover.webp"
+    },
+    "process": []
+  }
+]

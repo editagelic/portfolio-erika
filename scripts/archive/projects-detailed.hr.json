@@ -1,0 +1,536 @@
+[
+  {
+    "slug": "native-jeeps",
+    "title": "Native Jeeps",
+    "types": [
+      "UX/UI dizajn",
+      "Rezervacijsko iskustvo",
+      "Web dizajn"
+    ],
+    "hero_image": "assets/images/native-jeeps/cover.webp",
+    "facts": [
+      [
+        "Vrsta",
+        "Rezervacijsko iskustvo · Web dizajn"
+      ],
+      [
+        "Moja uloga",
+        "UX/UI dizajn: analiza, wireframeovi, dizajn sučelja"
+      ],
+      [
+        "Platforma",
+        "Web, desktop i mobitel"
+      ],
+      [
+        "Alati",
+        "Figma"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "card": "Redizajn načina na koji korisnici uspoređuju Jeep izlete, biraju termin i plaćaju, kako bi svaki korak rezervacije bio jasniji.",
+    "role_short": "Analiza, wireframeovi, UI",
+    "category": "Rezervacijsko iskustvo",
+    "year": "2025",
+    "short": "Redizajn rezervacije Jeep izleta s fokusom na jasniji odabir izleta, termina i završetak rezervacije.",
+    "overview": [
+      "Native Jeeps je platforma za rezervaciju avanturističkih Jeep izleta. Rezervacija uključuje usporedbu izleta, odabir datuma i termina, broja vozila i osoba te plaćanje.",
+      "Radila sam na UX/UI dizajnu rezervacijskog iskustva: analizirala sam usporediv rezervacijski sustav, odabrala obrasce koje vrijedi preuzeti, izradila low-fidelity wireframeove za desktop i mobitel te oblikovala finalno sučelje i style guide."
+    ],
+    "problem": [
+      "Cilj je bio istražiti mogućnosti poboljšanja postojećeg procesa rezervacije kako bi korisnici jednostavnije pregledavali ponudu, odabrali termin i dovršili rezervaciju."
+    ],
+    "approach": [
+      {
+        "title": "Analiza usporedivog rezervacijskog sustava",
+        "text": [
+          "Prvi korak bio je istraživanje rezervacijskog sustava FareHarbor i analiza elemenata koji bi mogli poboljšati korisničko iskustvo Native Jeeps stranice.",
+          "Izdvojila sam funkcionalnosti koje korisnicima olakšavaju snalaženje i donošenje odluka: kartice izleta s fotografijama, kalendar dostupnosti, ocjene i recenzije, galeriju fotografija, pregled ključnih informacija poput trajanja, mjesta okupljanja, veličine grupe i uvjeta otkazivanja te pregled cijene i detalja rezervacije."
+        ],
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/research-cards.webp",
+            "caption": "FareHarbor: kartice izleta s fotografijama ubrzavaju pregled ponude"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-tour.webp",
+            "caption": "FareHarbor: recenzije, galerija, ključne informacije i kalendar na jednoj stranici"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-date.webp",
+            "caption": "FareHarbor: odabrani datum prikazuje dostupne termine"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-plan.webp",
+            "caption": "FareHarbor: broj osoba i pregled cijene"
+          }
+        ],
+        "columns": 2
+      },
+      {
+        "title": "Wireframeovi",
+        "text": [
+          "Na temelju analize izradila sam low-fidelity wireframeove za desktop i mobilnu verziju stranice.",
+          "Wireframeovi reorganiziraju sadržaj i uvode odabrane obrasce u postojeći proces rezervacije, od odabira izleta do završnog koraka plaćanja."
+        ],
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/wf-tours.webp",
+            "caption": "Popis izleta s fotografijama, cijenom i trajanjem"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-page.webp",
+            "caption": "Stranica izleta s kalendarom fiksiranim pri skrolanju"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-booking.webp",
+            "caption": "Odabir termina i vrste izleta"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-vehicles.webp",
+            "caption": "Broj vozila, odraslih i djece"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-checkout.webp",
+            "caption": "Checkout bez glavne navigacije"
+          }
+        ],
+        "columns": 2
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Rezervacija uvijek na vidiku",
+        "problem": "Odabir datuma, termina i vrste izleta glavna je radnja na stranici izleta, ali stranica sadrži i puno pratećeg sadržaja: fotografije, recenzije i ključne informacije.",
+        "change": "Kalendar za odabir datuma, termina i vrste izleta postavila sam uz sadržaj izleta i fiksirala ga pri skrolanju.",
+        "why": "Posjetitelj može čitati o izletu i istovremeno provjeriti dostupnost, bez vraćanja na vrh stranice.",
+        "benefit": "Manje koraka između odluke o izletu i početka rezervacije.",
+        "image": {
+          "src": "assets/images/native-jeeps/tour-desktop.webp",
+          "caption": "Finalna stranica izleta: panel za rezervaciju stoji uz sadržaj izleta"
+        }
+      },
+      {
+        "title": "Izleti koje je lako usporediti",
+        "problem": "Za odabir izleta korisnici trebaju usporediti cijenu, trajanje i izgled pojedinog izleta.",
+        "change": "Kartice izleta prikazuju fotografiju s osnovnom cijenom i trajanjem, a stranica izleta okuplja fotografije, recenzije i ključne informacije na jednom mjestu.",
+        "why": "Analiza je pokazala da ti obrasci pomažu pri pregledavanju ponude i donošenju odluke.",
+        "benefit": "Brža usporedba prije otvaranja izleta i manje otvorenih pitanja na samoj stranici izleta.",
+        "image": {
+          "src": "assets/images/native-jeeps/tours-mobile.webp",
+          "caption": "Finalni popis izleta na mobitelu: fotografija, cijena i trajanje na svakoj kartici"
+        }
+      },
+      {
+        "title": "Fokusiran checkout",
+        "problem": "Završni korak spaja detalje narudžbe, podatke za naplatu i plaćanje, a u njemu se rezervacija i dovršava.",
+        "change": "Checkout nema glavnu navigaciju, ukupna cijena je stalno istaknuta, a detalji narudžbe prikazani su uz podatke za plaćanje.",
+        "why": "Bez nepovezanih linkova pažnja ostaje na dovršetku rezervacije, a vidljiva ukupna cijena sprječava iznenađenja pri plaćanju.",
+        "benefit": "Jasniji završni korak s manje ometanja.",
+        "image": {
+          "src": "assets/images/native-jeeps/checkout.webp",
+          "caption": "Finalni checkout: bez glavne navigacije, ukupna cijena uvijek vidljiva"
+        }
+      }
+    ],
+    "solution": {
+      "text": [
+        "Finalni dizajn obuhvaća stranicu izleta s odabirom datuma, termina i broja džipova, popis izleta na mobitelu, podatke za rezervaciju i naplatu, stanja kupona u košarici, odabir načina plaćanja i checkout, uz pripadajući style guide."
+      ],
+      "images": [
+        {
+          "src": "assets/images/native-jeeps/booking-mobile.webp",
+          "caption": "Rezervacija i podaci za naplatu"
+        },
+        {
+          "src": "assets/images/native-jeeps/cart-coupon.webp",
+          "caption": "Stanja kupona u košarici"
+        },
+        {
+          "src": "assets/images/native-jeeps/payment.webp",
+          "caption": "Odabir načina plaćanja"
+        },
+        {
+          "src": "assets/images/native-jeeps/style-guide.webp",
+          "caption": "Style guide"
+        }
+      ]
+    },
+    "reflection": [
+      "Kroz ovaj projekt naučila sam kako analizirati postojeća digitalna rješenja, prepoznati funkcionalnosti koje donose vrijednost korisnicima i primijeniti ih u vlastitom dizajnerskom procesu. Posebno sam se usmjerila na organizaciju informacija i oblikovanje korisničkog puta koji rezervaciju čini jasnijom i jednostavnijom."
+    ]
+  },
+  {
+    "slug": "cycling-school",
+    "title": "Škola biciklizma Zagreb",
+    "types": [
+      "UX/UI dizajn",
+      "Redizajn weba",
+      "Informacijska arhitektura"
+    ],
+    "hero_image": "assets/images/cycling-school/cover.webp",
+    "facts": [
+      [
+        "Vrsta",
+        "Redizajn weba · Informacijska arhitektura"
+      ],
+      [
+        "Moja uloga",
+        "UX/UI dizajn: analiza stranice, struktura, wireframeovi, dizajn sučelja"
+      ],
+      [
+        "Platforma",
+        "Web, desktop i mobitel"
+      ],
+      [
+        "Alati",
+        "Figma"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "card": "Stranica na predlošku na kojoj je bilo teško pronaći programe, cijene i prijavu. Restrukturirala sam sadržaj i oblikovala jasniju responzivnu stranicu.",
+    "role_short": "Analiza stranice, informacijska arhitektura, wireframeovi, UI",
+    "category": "Redizajn weba",
+    "year": "2025",
+    "short": "Redizajn web-stranice zagrebačke škole biciklizma s fokusom na jasniju strukturu sadržaja, jednostavniju navigaciju i lakši pristup programima, cijenama i prijavi.",
+    "overview": [
+      "Škola biciklizma Zagreb nudi biciklističke programe, treninge i aktivnosti. Posjetitelji na web-stranici traže informacije o programima, treninzima, cijenama i načinu prijave.",
+      "Analizirala sam postojeću web-stranicu, restrukturirala njezin sadržaj, izradila wireframeove za ključne stranice te oblikovala finalno responzivno sučelje i style guide."
+    ],
+    "problem": [
+      "Postojeća web-stranica temeljila se na WordPress predlošku, a sadržaj je bio prenatrpan i nedovoljno pregledan. Velika količina informacija i nejasna struktura otežavale su pronalaženje ključnih sadržaja.",
+      "Glavni izazov bio je osmisliti jednostavniju organizaciju stranice koja posjetiteljima omogućuje brži pristup informacijama i jasnije ističe mogućnosti prijave i učlanjenja."
+    ],
+    "approach": [
+      {
+        "title": "Analiza postojeće stranice",
+        "text": [
+          "Prvi korak bio je pregled postojeće web-stranice i analiza njezine strukture, navigacije i rasporeda sadržaja.",
+          "Posebnu pozornost posvetila sam načinu na koji su predstavljeni programi, informacije o treninzima, novosti i prijave za članstvo. Analizom sam prepoznala potrebu za jasnijim razdvajanjem sadržaja, boljom vizualnom hijerarhijom i jednostavnijim pristupom najvažnijim informacijama."
+        ],
+        "images": [
+          {
+            "src": "assets/images/cycling-school/old-news.webp",
+            "caption": "Stara stranica: Novosti"
+          },
+          {
+            "src": "assets/images/cycling-school/old-coaching.webp",
+            "caption": "Stara stranica: Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/old-article.webp",
+            "caption": "Stara stranica: blog članak"
+          }
+        ],
+        "columns": 3
+      },
+      {
+        "title": "Prije i poslije",
+        "text": [],
+        "compare": [
+          {
+            "src": "assets/images/cycling-school/old-member.webp",
+            "caption": "Prije: postojeća stranica „Učlani se”"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-member.webp",
+            "caption": "Poslije: ista stranica restrukturirana u wireframeu"
+          }
+        ]
+      },
+      {
+        "title": "Wireframeovi",
+        "text": [
+          "Na temelju analize izradila sam low-fidelity wireframeove za ključne stranice web-sjedišta.",
+          "Cilj je bio definirati raspored i redoslijed sekcija prije vizualnog dizajna, kako bi svaka stranica imala jasnu svrhu i logičan tijek informacija. Pritom sam vodila računa o preglednosti, dosljednosti elemenata i logičnom redoslijedu sadržaja."
+        ],
+        "images": [
+          {
+            "src": "assets/images/cycling-school/wf-home.webp",
+            "caption": "Naslovnica"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-coaching.webp",
+            "caption": "Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-news.webp",
+            "caption": "Novosti"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-article.webp",
+            "caption": "Blog članak"
+          }
+        ],
+        "columns": 4
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Sadržaj prema važnosti za posjetitelja",
+        "problem": "Stranica temeljena na predlošku prikazivala je veliku količinu informacija bez jasne strukture, pa je ključan sadržaj bilo teško pronaći.",
+        "change": "Sadržaj sam podijelila u jasne cjeline i poredala ih prema važnosti za posjetitelja.",
+        "why": "Jasna hijerarhija omogućuje brzo pregledavanje stranice i brži dolazak do programa, treninga i cijena.",
+        "benefit": "Ključne informacije lakše je pronaći.",
+        "image": {
+          "src": "assets/images/cycling-school/home-desktop.webp",
+          "caption": "Finalna naslovnica: sadržaj u jasnim cjelinama, istaknuta prijava"
+        }
+      },
+      {
+        "title": "Prijava tamo gdje je potrebna",
+        "problem": "Prijava i učlanjenje nisu bili jasno istaknuti na postojećoj stranici.",
+        "change": "Istaknula sam programe, cijene i članstvo, a obrasce za prijavu postavila na stranice na kojima su posjetiteljima najrelevantniji.",
+        "why": "Netko tko je upravo pročitao o programu može se odmah prijaviti, bez traženja obrasca.",
+        "benefit": "Kraći put od informacije do prijave.",
+        "image": {
+          "src": "assets/images/cycling-school/signup-mobile.webp",
+          "caption": "Finalna naslovnica i obrazac za prijavu na mobitelu"
+        }
+      },
+      {
+        "title": "Dosljedna navigacija i podnožje",
+        "problem": "Nejasna struktura otežavala je kretanje između različitih dijelova stranice.",
+        "change": "Sve stranice koriste istu strukturu navigacije i podnožja.",
+        "why": "Uz predvidljivu navigaciju posjetitelj stranicu nauči samo jednom.",
+        "benefit": "Lakše snalaženje na svim stranicama."
+      }
+    ],
+    "solution": {
+      "text": [
+        "Finalni dizajn obuhvaća naslovnicu s otvorenim upisima, naslovnicu i prijavu na mobitelu, kalendar utrka i style guide."
+      ],
+      "images": [
+        {
+          "src": "assets/images/cycling-school/calendar.webp",
+          "caption": "Kalendar utrka"
+        },
+        {
+          "src": "assets/images/cycling-school/style-guide.webp",
+          "caption": "Style guide"
+        }
+      ]
+    },
+    "reflection": [
+      "Kroz ovaj projekt naučila sam koliko je važno definirati dobru strukturu web-stranice prije početka vizualnog dizajna. Izrada wireframeova pomogla mi je bolje razumjeti povezanost između organizacije sadržaja, navigacije i korisničkog iskustva.",
+      "Posebno sam se usmjerila na to kako postojeći, sadržajno opterećen predložak pretvoriti u jednostavniju i logičnije organiziranu strukturu."
+    ]
+  },
+  {
+    "slug": "paperkarma",
+    "title": "PaperKarma",
+    "types": [
+      "UX/UI dizajn",
+      "Web aplikacija",
+      "Redizajn usluge"
+    ],
+    "hero_image": "assets/images/paperkarma/cover.webp",
+    "facts": [
+      [
+        "Vrsta",
+        "Web aplikacija · Redizajn usluge"
+      ],
+      [
+        "Moja uloga",
+        "UX/UI dizajn: korisnički tokovi, wireframeovi, dizajn sučelja"
+      ],
+      [
+        "Platforma",
+        "Web aplikacija, desktop i mobitel"
+      ],
+      [
+        "Alati",
+        "Figma"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "card": "Odjava od neželjene pošte zahtijeva različite korake za svakog pošiljatelja. Razradila sam tokove i oblikovala sučelje u kojem su svaki zahtjev i njegov status jasni.",
+    "role_short": "Korisnički tokovi, wireframeovi, UI",
+    "category": "Web aplikacija",
+    "year": "2025",
+    "short": "Redizajn web-usluge za odjavu od neželjene pošte s fokusom na jasnije upravljanje zahtjevima, jednostavnije tokove i dosljedne obrasce sučelja.",
+    "overview": [
+      "PaperKarma je digitalna usluga koja korisnicima omogućuje podnošenje zahtjeva za prestanak primanja neželjene fizičke pošte.",
+      "Razradila sam korisničke tokove za ključne funkcionalnosti usluge, izradila low-fidelity wireframeove i oblikovala sučelje za desktop i mobitel."
+    ],
+    "problem": [
+      "Proces odjave uključuje različite korake i scenarije, ovisno o vrsti pošiljatelja i načinu odjave. Izazov je bio organizirati te funkcionalnosti u jednostavan i razumljiv tok, kako bi korisnici uvijek znali što trebaju napraviti, u kojoj je fazi njihov zahtjev i koje su im mogućnosti dostupne."
+    ],
+    "approach": [
+      {
+        "title": "Razrada korisničkih tokova",
+        "text": [
+          "Prvi dio projekta bila je razrada korisničkih tokova za ključne funkcionalnosti. Kroz low-fidelity wireframeove i povezane ekrane definirala sam korake koje korisnik prolazi te razmotrila različite scenarije i moguće prepreke.",
+          "Tokovi su obuhvatili prijavu i registraciju s potvrdom putem koda, pregled zahtjeva s početnim stanjem te aktivnim i arhiviranim zahtjevima, kreiranje novog zahtjeva za odjavu, načine odjave koji se razlikuju prema vrsti pošiljatelja, praćenje statusa te upravljanje osobnim podacima, adresama, uređajima i pretplatom."
+        ],
+        "images": [],
+        "columns": 2
+      },
+      {
+        "title": "Wireframeovi",
+        "text": [
+          "Na temelju korisničkih tokova izradila sam low-fidelity wireframeove koji prikazuju strukturu ekrana, raspored elemenata i povezanost pojedinih koraka.",
+          "Najzahtjevniji dio bio je proces odjave koji podržava različite vrste pošiljatelja, a pritom ostaje jednostavan. Poseban naglasak stavila sam na pretraživanje pošiljatelja, odabir odgovarajuće adrese i prilagodbu koraka zahtjevima pojedinog pošiljatelja."
+        ],
+        "images": [
+          {
+            "src": "assets/images/paperkarma/wf-login-requests.webp",
+            "caption": "Prijava, registracija i pregled zahtjeva, uključujući početno stanje i arhivirane zahtjeve"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-opt-out-flow.webp",
+            "caption": "Novi zahtjev za odjavu: pretraživanje pošiljatelja, odabir adrese i koraci prema vrsti pošiljatelja"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-settings.webp",
+            "caption": "Postavke: pretplata, adrese, profil i aliasi"
+          }
+        ],
+        "columns": 1
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Koraci odjave prilagođeni pošiljatelju",
+        "problem": "Odjava uključuje različite korake ovisno o pošiljatelju i njegovu načinu odjave.",
+        "change": "Tok odjave osmislila sam tako da se koraci prilagođavaju vrsti pošiljatelja, uključujući dodatne potvrde, odabir organizacija i unos posebnih kodova, prikazane kao numerirani koraci.",
+        "why": "Korisnik prolazi samo korake koji se odnose na njegov zahtjev, a oznaka koraka pokazuje gdje se nalazi.",
+        "benefit": "Složen proces koji ostaje razumljiv.",
+        "image": {
+          "src": "assets/images/paperkarma/opt-out-steps.webp",
+          "caption": "Finalni tok odjave s numeriranim koracima prilagođenima pošiljatelju"
+        }
+      },
+      {
+        "title": "Status zahtjeva kao vremenska linija",
+        "problem": "Korisnici trebaju znati u kojoj je fazi njihov zahtjev i što slijedi.",
+        "change": "Svaki zahtjev prikazuje napredak na vremenskoj liniji s jasno označenim koracima, od kreiranog i obrađenog do poslanog i odjavljenog.",
+        "why": "Vremenska linija na prvi pogled pokazuje trenutačnu i sljedeću fazu.",
+        "benefit": "Manje nesigurnosti oko toga napreduje li zahtjev.",
+        "image": {
+          "src": "assets/images/paperkarma/request-timeline.webp",
+          "caption": "Finalni detalj zahtjeva s vremenskom linijom statusa"
+        }
+      },
+      {
+        "title": "Organizirani zahtjevi i vođeni početak",
+        "problem": "Novi korisnik bez zahtjeva i korisnik s mnogo zahtjeva trebaju različitu polaznu točku.",
+        "change": "Početno stanje usmjerava nove korisnike na kreiranje prvog zahtjeva, aktivni i arhivirani zahtjevi su odvojeni, a radnje poput arhiviranja zahtjeva ili brisanja uređaja traže potvrdu.",
+        "why": "Svaki korisnik vidi jasan sljedeći korak, a nepovratne radnje teže je pokrenuti slučajno.",
+        "benefit": "Jednostavnije praćenje i manje slučajnih promjena.",
+        "image": {
+          "src": "assets/images/paperkarma/requests-desktop.webp",
+          "caption": "Finalni popis zahtjeva sa statusnim oznakama"
+        }
+      }
+    ],
+    "solution": {
+      "text": [
+        "Nakon razrade strukture i korisničkih tokova oblikovala sam sučelje za desktop i mobitel. Fokus je bio na preglednom prikazu zahtjeva, jasnim statusnim oznakama, dosljednim komponentama i jednostavnom pristupu glavnim funkcionalnostima."
+      ],
+      "images": [
+        {
+          "src": "assets/images/paperkarma/requests-mobile.webp",
+          "caption": "Zahtjevi i vremenska linija na mobitelu"
+        },
+        {
+          "src": "assets/images/paperkarma/addresses.webp",
+          "caption": "Adrese i aliasi"
+        },
+        {
+          "src": "assets/images/paperkarma/address-pricing-mobile.webp",
+          "caption": "Adrese i cjenik na mobitelu"
+        },
+        {
+          "src": "assets/images/paperkarma/pricing.webp",
+          "caption": "Cjenik"
+        }
+      ]
+    },
+    "reflection": [
+      "Kroz ovaj projekt stekla sam bolje razumijevanje dizajniranja složenijih korisničkih tokova i povezanosti različitih funkcionalnosti unutar digitalnog proizvoda. Naučila sam koliko je važno predvidjeti različite scenarije, jasno komunicirati status radnji i oblikovati sučelje koje korisnika vodi kroz proces korak po korak."
+    ]
+  },
+  {
+    "slug": "zrnce",
+    "title": "Zrnce",
+    "types": [
+      "Vizualni identitet",
+      "Branding"
+    ],
+    "hero_image": "assets/images/zrnce/cover.webp",
+    "facts": [
+      [
+        "Vrsta",
+        "Vizualni identitet · Branding"
+      ],
+      [
+        "Moja uloga",
+        "Brand dizajn"
+      ],
+      [
+        "Primjena",
+        "Ambalaža, tisak, društvene mreže"
+      ],
+      [
+        "Alati",
+        "Illustrator, Photoshop, InDesign"
+      ]
+    ],
+    "card": "Vizualni identitet coffee-to-go brenda.",
+    "role_short": "Brand dizajn",
+    "category": "Vizualni identitet",
+    "year": "",
+    "short": "Vizualni identitet coffee-to-go brenda, primijenjen na ambalaži, tisku i društvenim mrežama.",
+    "secondary": true,
+    "overview": [
+      "Zrnce je vizualni identitet brenda kave. Cilj je bio oblikovati prepoznatljiv i vizualno dosljedan identitet koji odražava karakter brenda i može se primjenjivati na različitim komunikacijskim i promotivnim materijalima.",
+      "Istražila sam vizualni smjer i razvila koncept identiteta, oblikovala logotip i njegove varijante, odabrala tipografiju i paletu boja u skladu s karakterom brenda, razvila prateće grafičke elemente te prikazala primjenu identiteta na materijalima brenda."
+    ],
+    "problem": [
+      "Vizualni jezik trebao je biti jednostavan, prepoznatljiv i prilagodljiv različitim formatima, a logotip, tipografija, boje i ostali grafički elementi zajedno su morali činiti jedinstven identitet."
+    ],
+    "approach": [],
+    "decisions": [],
+    "solution": {
+      "text": [],
+      "images": [
+        {
+          "src": "assets/images/zrnce/social.webp",
+          "caption": "Instagram objave i storyji"
+        },
+        {
+          "src": "assets/images/zrnce/cups.webp",
+          "caption": "Čaše za tri okusa"
+        },
+        {
+          "src": "assets/images/zrnce/bags.webp",
+          "caption": "Vrećice kave"
+        },
+        {
+          "src": "assets/images/zrnce/billboard-red.webp",
+          "caption": "Billboard kampanja"
+        },
+        {
+          "src": "assets/images/zrnce/poster-blue.webp",
+          "caption": "Plakat, karamela"
+        },
+        {
+          "src": "assets/images/zrnce/billboard-green.webp",
+          "caption": "Billboard, čokolada"
+        }
+      ]
+    },
+    "reflection": [
+      "Kroz projekt sam razvijala vještine oblikovanja vizualnog identiteta i konceptualnog razmišljanja. Naučila sam koliko je važna dosljednost svih vizualnih elemenata te kako kvalitetan identitet mora biti prepoznatljiv, funkcionalan i prilagodljiv različitim primjenama."
+    ]
+  }
+]

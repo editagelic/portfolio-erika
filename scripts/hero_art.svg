@@ -1,0 +1,51 @@
+<svg class="hero-art" viewBox="0 0 560 480" fill="none" role="img" aria-label="{ARIA}">
+  <!-- browser wireframe -->
+  <g data-drag data-depth="14"><g class="ha-float ha-f1">
+    <rect class="ha-card" x="60" y="40" width="400" height="290" rx="16"/>
+    <path class="ha-stroke" d="M60 82h400"/>
+    <circle class="ha-dotc" cx="84" cy="61" r="5"/><circle class="ha-dotc" cx="102" cy="61" r="5"/><circle class="ha-dotc" cx="120" cy="61" r="5"/>
+    <rect class="ha-soft" x="150" y="53" width="220" height="16" rx="8"/>
+    <rect class="ha-soft" x="84" y="104" width="160" height="110" rx="10"/>
+    <path class="ha-stroke" d="M98 198l38-40 26 26 18-16 50 30"/>
+    <circle class="ha-stroke" cx="210" cy="132" r="10"/>
+    <rect class="ha-ink" x="264" y="110" width="150" height="14" rx="7"/>
+    <rect class="ha-soft" x="264" y="138" width="170" height="10" rx="5"/>
+    <rect class="ha-soft" x="264" y="158" width="130" height="10" rx="5"/>
+    <rect class="ha-accent" x="264" y="184" width="96" height="30" rx="15"/>
+    <rect class="ha-soft" x="84" y="236" width="104" height="70" rx="10"/>
+    <rect class="ha-soft" x="200" y="236" width="104" height="70" rx="10"/>
+    <rect class="ha-soft" x="316" y="236" width="118" height="70" rx="10"/>
+  </g></g>
+  <!-- pen tool curve with anchors -->
+  <g data-drag data-depth="34"><g class="ha-float ha-f3">
+    <path class="ha-hit" d="M330 420C380 330 470 470 530 360"/>
+    <path class="ha-pen" d="M330 420C380 330 470 470 530 360"/>
+    <path class="ha-handle" d="M300 470L360 370M490 440L530 360L550 320"/>
+    <rect class="ha-anchor" x="324" y="414" width="12" height="12" rx="2"/>
+    <rect class="ha-anchor" x="524" y="354" width="12" height="12" rx="2"/>
+    <circle class="ha-knob" cx="360" cy="370" r="5"/><circle class="ha-knob" cx="550" cy="320" r="5"/>
+  </g></g>
+  <!-- phone wireframe -->
+  <g data-drag data-depth="26"><g class="ha-float ha-f2">
+    <rect class="ha-card" x="16" y="218" width="150" height="250" rx="24"/>
+    <rect class="ha-soft" x="68" y="230" width="46" height="8" rx="4"/>
+    <rect class="ha-soft" x="32" y="256" width="118" height="78" rx="10"/>
+    <rect class="ha-ink" x="32" y="348" width="86" height="10" rx="5"/>
+    <rect class="ha-soft" x="32" y="368" width="110" height="8" rx="4"/>
+    <rect class="ha-soft" x="32" y="384" width="74" height="8" rx="4"/>
+    <rect class="ha-accent" x="32" y="414" width="118" height="30" rx="15"/>
+  </g></g>
+  <!-- colour swatches: click to recolour the wireframes -->
+  <g class="ha-swatches" data-depth="20">
+    <circle class="ha-sw is-on" data-sw="" cx="510" cy="76" r="14"/>
+    <circle class="ha-sw" data-sw="#ff5a3c" cx="510" cy="112" r="14"/>
+    <circle class="ha-sw" data-sw="#2447d9" cx="510" cy="148" r="14"/>
+    <circle class="ha-sw" data-sw="#8b5cf6" cx="510" cy="184" r="14"/>
+  </g>
+  <!-- collaborator cursor -->
+  <g class="ha-cursor-wrap" data-depth="40"><g class="ha-cursor">
+    <path class="ha-cur" d="M392 228l0 46 12-12 10 22 10-5-10-21 17-1z"/>
+    <rect class="ha-accent" x="414" y="276" width="62" height="24" rx="12"/>
+    <text class="ha-label" x="445" y="292" text-anchor="middle">Erika</text>
+  </g></g>
+</svg>

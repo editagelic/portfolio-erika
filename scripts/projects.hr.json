@@ -1,0 +1,433 @@
+[
+  {
+    "slug": "m-student",
+    "title": "m-student",
+    "category": "UX/UI dizajn · Mobilno bankarstvo",
+    "home": "Studentske usluge u mobilnoj aplikaciji Zagrebačke banke: subvencije za menzu, plaćanja i parking, organizirani u jasne tokove usmjerene na zadatak.",
+    "summary": "m-student donosi svakodnevne studentske usluge u mobilnu aplikaciju Zagrebačke banke. Prikazani ekrani obuhvaćaju Menzu (subvencije za prehranu), IziPay (plaćanja) i m-parking, dizajnirane unutar postojećeg dizajn sustava banke.",
+    "cover": {
+      "src": "assets/images/m-student/menza.webp"
+    },
+    "hero_image": "assets/images/m-student/menza.webp",
+    "info": [
+      [
+        "Vrsta projekta",
+        "Mobilno bankarstvo"
+      ],
+      [
+        "Platforma",
+        "Mobilna aplikacija"
+      ],
+      [
+        "Fokus dizajna",
+        "UX/UI dizajn"
+      ],
+      [
+        "Tvrtka",
+        "Zagrebačka banka"
+      ],
+      [
+        "Godina",
+        "2026"
+      ]
+    ],
+    "challenge": [
+      "Svaka usluga ima vlastitu logiku: Menza se temelji na stanju i limitima, IziPay na odabiru računa i primatelja, a m-parking na lokaciji, zoni i vrsti karte. Izazov je bio objediniti tri različite funkcionalnosti u dosljedno iskustvo, uz pregled ključnih informacija i razumljiv slijed koraka.",
+      "Na tim sam tokovima radila koristeći postojeće komponente i obrasce banke, u suradnji s produktnim i razvojnim timom. U Menzi su na vrhu preostala subvencija, današnja potrošnja u odnosu na dnevni limit i razina prava, transakcije su u zasebnoj kartici, a QR kod je udaljen jedan dodir. IziPay plaćanje drži u jednom obrascu, od računa i primatelja do iznosa, nakon čega slijedi ekran potvrde koji ponavlja sve podatke. U m-parkingu vozilo i aktivna karta ostaju vidljivi na vrhu, a vrste karata uspoređuju se na jednom popisu sa zonom i cijenom.",
+      "Rad unutar postojećeg dizajn sustava pokazao mi je koliko je dosljednost važna: kad se ponavljaju ista polja, popisi i gumbi, svaka nova funkcionalnost djeluje poznato već pri prvom korištenju."
+    ],
+    "process": [],
+    "gallery": [
+      {
+        "src": "assets/images/m-student/menza-qr.webp",
+        "alt": "Menza: pregled subvencija, povijest transakcija i QR kod"
+      },
+      {
+        "src": "assets/images/m-student/izipay.webp",
+        "alt": "IziPay: obrazac za plaćanje, odabir kontakta i potvrda plaćanja"
+      },
+      {
+        "src": "assets/images/m-student/parking.webp",
+        "alt": "Parking: pregled, odabir karte i aktivne karte"
+      }
+    ]
+  },
+  {
+    "slug": "cycling-school",
+    "title": "Škola biciklizma Zagreb",
+    "category": "UX/UI dizajn · Redizajn weba",
+    "home": "Restrukturiranje sadržajno opterećene WordPress stranice kako bi programi, cijene i članstvo bili lako dostupni na svakom ekranu.",
+    "summary": "Redizajn web-stranice Škole biciklizma Zagreb s fokusom na jasniju informacijsku arhitekturu, jednostavniju navigaciju i lakši pristup programima, cijenama i članstvu.",
+    "hero_image": "assets/images/cycling-school/cover.webp",
+    "info": [
+      [
+        "Moja uloga",
+        "UX/UI dizajn"
+      ],
+      [
+        "Vrsta projekta",
+        "Redizajn weba"
+      ],
+      [
+        "Platforma",
+        "Web, desktop i mobitel"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/cycling-school/home-desktop.webp",
+        "alt": "Naslovnica s otvorenim upisima"
+      },
+      {
+        "src": "assets/images/cycling-school/signup-mobile.webp",
+        "alt": "Naslovnica i obrazac za prijavu na mobitelu"
+      },
+      {
+        "src": "assets/images/cycling-school/news-desktop.webp",
+        "alt": "Stranica s novostima"
+      },
+      {
+        "src": "assets/images/cycling-school/news-mobile.webp",
+        "alt": "Novosti i članak na mobitelu"
+      },
+      {
+        "src": "assets/images/cycling-school/article.webp",
+        "alt": "Blog članak"
+      },
+      {
+        "src": "assets/images/cycling-school/gallery.webp",
+        "alt": "Galerija fotografija u članku"
+      },
+      {
+        "src": "assets/images/cycling-school/calendar.webp",
+        "alt": "Kalendar utrka"
+      },
+      {
+        "src": "assets/images/cycling-school/style-guide.webp",
+        "alt": "Style guide za Školu biciklizma Zagreb"
+      }
+    ],
+    "challenge": [
+      "Postojeći WordPress predložak miješao je novosti, programe, informacije o treninzima i obrasce za prijavu na dugim, zbijenim stranicama. Posjetitelji koji traže program, cijenu ili način učlanjenja morali su skrolati kroz nepovezan sadržaj, a najvažnija radnja, prijava, lako se previdjela.",
+      "Krenula sam od pregleda postojećih stranica i grupiranja sadržaja prema onome što posjetitelji dolaze pronaći. Wireframeovima sam prije vizualnog dizajna odredila jasan redoslijed sekcija za svaku ključnu stranicu: najprije programi i cijene, zatim istaknuto članstvo, a obrasci za prijavu odmah nakon informacija na koje se odnose. Dosljedna navigacija i podnožje, jača vizualna hijerarhija i rasporedi prilagođeni mobitelu povezuju sve stranice.",
+      "Projekt je potvrdio da su mnogi problemi upotrebljivosti na sadržajno opterećenim stranicama strukturni: kad je sadržaj pravilno poredan, vizualni dizajn ima puno manje toga za popraviti."
+    ],
+    "cover": {
+      "src": "assets/images/cycling-school/cover.webp"
+    },
+    "process": [
+      {
+        "title": "Postojeća stranica",
+        "text": "Izvorne stranice: dugi, zbijeni rasporedi u kojima se programi, cijene i prijava natječu s novostima i partnerskim sadržajem.",
+        "columns": 4,
+        "images": [
+          {
+            "src": "assets/images/cycling-school/old-member.webp",
+            "caption": "Stara stranica: Učlani se"
+          },
+          {
+            "src": "assets/images/cycling-school/old-news.webp",
+            "caption": "Stara stranica: Novosti"
+          },
+          {
+            "src": "assets/images/cycling-school/old-coaching.webp",
+            "caption": "Stara stranica: Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/old-article.webp",
+            "caption": "Stara stranica: blog članak"
+          }
+        ]
+      },
+      {
+        "title": "Wireframeovi",
+        "text": "Svaka ključna stranica restrukturirana oko jedne svrhe, sa sekcijama poredanima prema važnosti prije vizualnog dizajna.",
+        "columns": 3,
+        "images": [
+          {
+            "src": "assets/images/cycling-school/wf-home.webp",
+            "caption": "Naslovnica"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-member.webp",
+            "caption": "Učlani se"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-coaching.webp",
+            "caption": "Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-news.webp",
+            "caption": "Novosti"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-article.webp",
+            "caption": "Blog članak"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "paperkarma",
+    "title": "PaperKarma",
+    "category": "UX/UI dizajn · Web aplikacija",
+    "home": "Web-usluga za zaustavljanje neželjene pošte, s tokovima odjave koji se prilagođavaju pošiljatelju i jasnim statusom svakog zahtjeva.",
+    "summary": "PaperKarma pomaže ljudima zaustaviti neželjenu fizičku poštu. Redizajnirala sam način na koji korisnici kreiraju zahtjeve za odjavu i prate njihov napredak, na računalu i mobitelu.",
+    "hero_image": "assets/images/paperkarma/cover.webp",
+    "info": [
+      [
+        "Moja uloga",
+        "UX/UI dizajn"
+      ],
+      [
+        "Vrsta projekta",
+        "Web aplikacija"
+      ],
+      [
+        "Platforma",
+        "Web aplikacija, desktop i mobitel"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/paperkarma/requests-desktop.webp",
+        "alt": "Popis zahtjeva sa statusnim oznakama"
+      },
+      {
+        "src": "assets/images/paperkarma/requests-mobile.webp",
+        "alt": "Zahtjevi i vremenska linija statusa na mobitelu"
+      },
+      {
+        "src": "assets/images/paperkarma/request-timeline.webp",
+        "alt": "Detalj zahtjeva s vremenskom linijom statusa"
+      },
+      {
+        "src": "assets/images/paperkarma/opt-out-steps.webp",
+        "alt": "Tok odjave u četiri koraka"
+      },
+      {
+        "src": "assets/images/paperkarma/addresses.webp",
+        "alt": "Adrese i aliasi"
+      },
+      {
+        "src": "assets/images/paperkarma/address-pricing-mobile.webp",
+        "alt": "Adrese i cjenik na mobitelu"
+      },
+      {
+        "src": "assets/images/paperkarma/pricing.webp",
+        "alt": "Pretplatni planovi"
+      }
+    ],
+    "challenge": [
+      "Odjava funkcionira drukčije za svakog pošiljatelja: neki traže dodatne potvrde, neki odabir organizacije, a drugi poseban kod. Nakon slanja korisnici moraju znati i što se događa s njihovim zahtjevom. Izazov je bio podržati sve te scenarije, a da jednostavni slučajevi ne postanu složeni.",
+      "Najprije sam razradila sve tokove, od prijave do postavki računa, a odjavu oblikovala kao numerirane korake koji se prilagođavaju vrsti pošiljatelja, tako da korisnik vidi samo korake koji se odnose na njega. Svaki zahtjev prikazuje napredak na vremenskoj liniji statusa, od kreiranog i obrađenog do poslanog i odjavljenog. Aktivni i arhivirani zahtjevi su odvojeni, početno stanje vodi nove korisnike do prvog zahtjeva, a nepovratne radnje poput arhiviranja zahtjeva ili uklanjanja uređaja traže potvrdu.",
+      "Dizajniranje za mnogo scenarija naučilo me da krenem od toka, a ne od ekrana: kad je logika razrađena, sučelje može ostati jednostavno."
+    ],
+    "cover": {
+      "src": "assets/images/paperkarma/cover.webp"
+    },
+    "process": [
+      {
+        "title": "Korisnički tokovi i wireframeovi",
+        "text": "Povezani low-fidelity ekrani koji pokrivaju sve ključne tokove, uključujući različite scenarije odjave.",
+        "columns": 1,
+        "images": [
+          {
+            "src": "assets/images/paperkarma/wf-login-requests.webp",
+            "caption": "Prijava, registracija i pregled zahtjeva, uključujući početno stanje i arhivirane zahtjeve"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-opt-out-flow.webp",
+            "caption": "Novi zahtjev za odjavu: pretraživanje pošiljatelja, odabir adrese i koraci prema vrsti pošiljatelja"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-settings.webp",
+            "caption": "Postavke: pretplata, adrese, profil i aliasi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "native-jeeps",
+    "title": "Native Jeeps",
+    "category": "UX/UI dizajn · Rezervacijsko iskustvo",
+    "home": "Redizajn rezervacije Jeep izleta, od usporedbe izleta i odabira termina do fokusiranog plaćanja.",
+    "summary": "Redizajn rezervacijskog iskustva Native Jeeps koji obuhvaća pronalazak izleta, odabir datuma i termina, vozila i sudionika te plaćanje, na računalu i mobitelu.",
+    "hero_image": "assets/images/native-jeeps/cover.webp",
+    "info": [
+      [
+        "Moja uloga",
+        "UX/UI dizajn"
+      ],
+      [
+        "Vrsta projekta",
+        "Rezervacijsko iskustvo"
+      ],
+      [
+        "Platforma",
+        "Web, desktop i mobitel"
+      ],
+      [
+        "Godina",
+        "2025"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/native-jeeps/tours-mobile.webp",
+        "alt": "Popis tura i stranica ture na mobitelu"
+      },
+      {
+        "src": "assets/images/native-jeeps/tour-desktop.webp",
+        "alt": "Stranica izleta s odabirom datuma, termina i džipa"
+      },
+      {
+        "src": "assets/images/native-jeeps/booking-mobile.webp",
+        "alt": "Rezervacija i odabir datuma na mobitelu"
+      },
+      {
+        "src": "assets/images/native-jeeps/checkout.webp",
+        "alt": "Checkout bez glavne navigacije"
+      },
+      {
+        "src": "assets/images/native-jeeps/checkout-mobile.webp",
+        "alt": "Checkout i podaci za naplatu na mobitelu"
+      },
+      {
+        "src": "assets/images/native-jeeps/cart-coupon.webp",
+        "alt": "Košarica sa stanjima kupona"
+      },
+      {
+        "src": "assets/images/native-jeeps/payment.webp",
+        "alt": "Odabir načina plaćanja"
+      },
+      {
+        "src": "assets/images/native-jeeps/style-guide.webp",
+        "alt": "Style guide za Native Jeeps"
+      }
+    ],
+    "challenge": [
+      "Rezervacija izleta uključuje niz odluka: koji izlet, koji datum i termin, koliko vozila i osoba te kako platiti. Svaki korak trebao je biti lako razumljiv, a cijena i sljedeća radnja uvijek jasni.",
+      "Analizirala sam FareHarbor, etablirani rezervacijski sustav, i preuzela obrasce koji pomažu pri odlučivanju: kartice izleta s fotografijom, cijenom i trajanjem za brzu usporedbu, stranicu izleta koja na jednom mjestu okuplja recenzije, galeriju i ključne informacije te kalendar koji za odabrani datum prikazuje dostupne termine. Na stranici izleta panel za rezervaciju ostaje vidljiv pri skrolanju, odabir vozila i sudionika ažurira ukupnu cijenu, a checkout nema glavnu navigaciju kako bi završni korak ostao fokusiran.",
+      "Proučavanje provjerenog sustava prije dizajniranja pomoglo mi je razlikovati obrasce koji stvarno pomažu u odlučivanju od onih koji samo dodaju šum."
+    ],
+    "cover": {
+      "src": "assets/images/native-jeeps/cover.webp"
+    },
+    "process": [
+      {
+        "title": "Analiza usporedivog rezervacijskog sustava",
+        "text": "FareHarbor ekrani s bilješkama o obrascima koje vrijedi preuzeti: kartice izleta, ključne informacije, recenzije i dostupnost po datumu.",
+        "columns": 2,
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/research-cards.webp",
+            "caption": "FareHarbor: kartice izleta s fotografijama ubrzavaju pregled ponude"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-tour.webp",
+            "caption": "FareHarbor: recenzije, galerija, ključne informacije i kalendar na jednoj stranici"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-date.webp",
+            "caption": "FareHarbor: odabrani datum prikazuje dostupne termine"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-plan.webp",
+            "caption": "FareHarbor: broj osoba i pregled cijene"
+          }
+        ]
+      },
+      {
+        "title": "Wireframeovi",
+        "text": "Low-fidelity wireframeovi za desktop i mobitel koji pokrivaju cijeli tok, od popisa izleta do plaćanja.",
+        "columns": 2,
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/wf-tours.webp",
+            "caption": "Popis izleta s fotografijama, cijenom i trajanjem"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-booking.webp",
+            "caption": "Odabir termina i vrste izleta"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-vehicles.webp",
+            "caption": "Broj vozila, odraslih i djece"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-checkout.webp",
+            "caption": "Checkout bez glavne navigacije"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zrnce",
+    "title": "Zrnce",
+    "category": "Vizualni identitet · Branding",
+    "home": "Vizualni identitet coffee-to-go brenda.",
+    "summary": "Zrnce je vizualni identitet coffee-to-go brenda, primijenjen na čašama, tiskanim materijalima i društvenim mrežama.",
+    "hero_image": "assets/images/zrnce/cover.webp",
+    "info": [
+      [
+        "Moja uloga",
+        "Brand dizajn"
+      ],
+      [
+        "Vrsta projekta",
+        "Vizualni identitet"
+      ],
+      [
+        "Primjena",
+        "Ambalaža, tisak, društvene mreže"
+      ]
+    ],
+    "gallery": [
+      {
+        "src": "assets/images/zrnce/cover.webp",
+        "alt": "Logotip Zrnce"
+      },
+      {
+        "src": "assets/images/zrnce/social.webp",
+        "alt": "Instagram objave i storyji"
+      },
+      {
+        "src": "assets/images/zrnce/cups.webp",
+        "alt": "Čaše za tri okusa"
+      },
+      {
+        "src": "assets/images/zrnce/billboard-red.webp",
+        "alt": "Billboard kampanja"
+      },
+      {
+        "src": "assets/images/zrnce/poster-blue.webp",
+        "alt": "Plakat, okus karamele"
+      },
+      {
+        "src": "assets/images/zrnce/billboard-green.webp",
+        "alt": "Billboard, okus čokolade"
+      }
+    ],
+    "secondary": true,
+    "challenge": [
+      "Identitet je trebao biti jednostavan i prepoznatljiv, dovoljno prilagodljiv za čaše, plakate, billboarde i društvene mreže, s tri okusa koja se lako razlikuju.",
+      "Oblikovala sam logotip, uzorak zrna kave, tipografiju i sustav boja s jednom bojom za svaki okus, a zatim ih dosljedno primijenila na svim materijalima."
+    ],
+    "cover": {
+      "src": "assets/images/zrnce/cover.webp"
+    },
+    "process": []
+  }
+]

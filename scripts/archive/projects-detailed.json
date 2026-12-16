@@ -1,0 +1,536 @@
+[
+  {
+    "slug": "native-jeeps",
+    "title": "Native Jeeps",
+    "types": [
+      "UX/UI Design",
+      "Booking Experience",
+      "Web Design"
+    ],
+    "hero_image": "assets/images/native-jeeps/cover.webp",
+    "facts": [
+      [
+        "Type",
+        "Booking experience · Web design"
+      ],
+      [
+        "My role",
+        "UX/UI design: analysis, wireframes, interface design"
+      ],
+      [
+        "Platform",
+        "Web, desktop and mobile"
+      ],
+      [
+        "Tools",
+        "Figma"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "card": "Redesigning how people compare jeep tours, choose a date and check out, so that every step of the booking is clearer.",
+    "role_short": "Analysis, wireframes, UI",
+    "category": "Booking experience",
+    "year": "2025",
+    "short": "A redesign of a jeep tour booking experience, focused on clearer tour selection, scheduling and checkout.",
+    "overview": [
+      "Native Jeeps is a platform for booking adventure jeep tours. Booking a tour means comparing tours, choosing a date and time slot, deciding on the number of vehicles and people, and paying.",
+      "I worked on the UX/UI design of the booking experience: analysing a comparable booking system, choosing which patterns to bring in, creating low-fidelity wireframes for desktop and mobile, and designing the final interface and its style guide."
+    ],
+    "problem": [
+      "The goal was to explore how the existing booking process could be improved, so that people booking a tour can browse the offer, pick a date and complete their booking more easily."
+    ],
+    "approach": [
+      {
+        "title": "Analysing a comparable booking system",
+        "text": [
+          "I started by studying the FareHarbor booking system and analysing which of its patterns could improve the Native Jeeps experience.",
+          "I focused on the features that help people orient themselves and decide: tour cards with photos, an availability calendar, ratings and reviews, a photo gallery, an overview of key information such as duration, meeting point, group size and cancellation terms, and a summary of the price and booking."
+        ],
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/research-cards.webp",
+            "caption": "FareHarbor: tour cards with photos make the offer quick to scan"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-tour.webp",
+            "caption": "FareHarbor: reviews, gallery, key information and calendar on one tour page"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-date.webp",
+            "caption": "FareHarbor: selecting a date reveals the available time slots"
+          },
+          {
+            "src": "assets/images/native-jeeps/research-plan.webp",
+            "caption": "FareHarbor: number of people and a running price summary"
+          }
+        ],
+        "columns": 2
+      },
+      {
+        "title": "Wireframes",
+        "text": [
+          "Based on the analysis, I created low-fidelity wireframes for the desktop and mobile versions of the site.",
+          "The wireframes reorganise the content and bring the selected patterns into the existing booking process, from choosing a tour to the final checkout step."
+        ],
+        "images": [
+          {
+            "src": "assets/images/native-jeeps/wf-tours.webp",
+            "caption": "Tour list with photos, price and duration"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-page.webp",
+            "caption": "Tour page with a booking calendar that stays fixed on scroll"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-tour-booking.webp",
+            "caption": "Choosing a time slot and tour type"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-vehicles.webp",
+            "caption": "Number of vehicles, adults and children"
+          },
+          {
+            "src": "assets/images/native-jeeps/wf-checkout.webp",
+            "caption": "Checkout without the main navigation"
+          }
+        ],
+        "columns": 2
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Booking stays in view on the tour page",
+        "problem": "Choosing a date, time slot and tour type is the main action on a tour page, but the page also carries a lot of supporting content: photos, reviews and key information.",
+        "change": "I placed a calendar for the date, time slot and tour type next to the tour content and kept it fixed while scrolling.",
+        "why": "Visitors can read about the tour and check availability at the same time, without scrolling back to start a booking.",
+        "benefit": "Fewer steps between deciding on a tour and starting the booking.",
+        "image": {
+          "src": "assets/images/native-jeeps/tour-desktop.webp",
+          "caption": "Final tour page: the booking panel stays next to the tour content"
+        }
+      },
+      {
+        "title": "Tours that are easy to compare",
+        "problem": "To choose between tours, people need to compare price, duration and what each tour looks like.",
+        "change": "Tour cards show a photo with the basic price and duration, and each tour page brings photos, reviews and key details together in one place.",
+        "why": "The analysis showed these patterns help people browse the offer and make a decision.",
+        "benefit": "Faster comparison before opening a tour, and fewer open questions once on the tour page.",
+        "image": {
+          "src": "assets/images/native-jeeps/tours-mobile.webp",
+          "caption": "Final tour list on mobile: photo, price and duration on every card"
+        }
+      },
+      {
+        "title": "A focused checkout",
+        "problem": "The final step combines order details, billing and payment, and it is where the booking is completed.",
+        "change": "The checkout drops the main site navigation, keeps the total price clearly visible and shows the order details together with the payment information.",
+        "why": "Removing unrelated links keeps attention on finishing the booking, and a visible total avoids surprises at payment.",
+        "benefit": "A clearer last step with fewer distractions.",
+        "image": {
+          "src": "assets/images/native-jeeps/checkout.webp",
+          "caption": "Final checkout: no main navigation, total always visible"
+        }
+      }
+    ],
+    "solution": {
+      "text": [
+        "The final design covers the tour page with date, time and jeep selection, the tour list on mobile, booking and billing details, cart and coupon states, payment method selection and checkout, supported by a style guide."
+      ],
+      "images": [
+        {
+          "src": "assets/images/native-jeeps/booking-mobile.webp",
+          "caption": "Booking and billing details"
+        },
+        {
+          "src": "assets/images/native-jeeps/cart-coupon.webp",
+          "caption": "Coupon states in the cart"
+        },
+        {
+          "src": "assets/images/native-jeeps/payment.webp",
+          "caption": "Payment method selection"
+        },
+        {
+          "src": "assets/images/native-jeeps/style-guide.webp",
+          "caption": "Style guide"
+        }
+      ]
+    },
+    "reflection": [
+      "This project taught me how to analyse existing digital products, recognise the features that bring real value to users and apply them in my own design process. I focused especially on organising information and shaping a user journey that makes booking clearer and simpler."
+    ]
+  },
+  {
+    "slug": "cycling-school",
+    "title": "Škola biciklizma Zagreb",
+    "types": [
+      "UX/UI Design",
+      "Website Redesign",
+      "Information Architecture"
+    ],
+    "hero_image": "assets/images/cycling-school/cover.webp",
+    "facts": [
+      [
+        "Type",
+        "Website redesign · Information architecture"
+      ],
+      [
+        "My role",
+        "UX/UI design: site analysis, structure, wireframes, interface design"
+      ],
+      [
+        "Platform",
+        "Web, desktop and mobile"
+      ],
+      [
+        "Tools",
+        "Figma"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "card": "A template-based website where programmes, prices and sign-up were hard to find. I restructured its content and designed a clearer responsive site.",
+    "role_short": "Site analysis, information architecture, wireframes, UI",
+    "category": "Website redesign",
+    "year": "2025",
+    "short": "A website redesign for a Zagreb cycling school, focused on clearer content structure, simpler navigation and easier access to programmes, prices and sign-up.",
+    "overview": [
+      "Škola biciklizma Zagreb offers cycling programmes, training sessions and activities. Visitors come to the website to find out about programmes, training, prices and how to sign up.",
+      "I analysed the existing website, restructured its content, created wireframes for the key pages and designed the final responsive interface and its style guide."
+    ],
+    "problem": [
+      "The existing website was built on a WordPress template, and its content was cluttered and hard to scan. The amount of information and an unclear structure made it difficult to find the key content.",
+      "The main challenge was to design a simpler site structure that gives visitors faster access to information and more clearly highlights how to sign up and become a member."
+    ],
+    "approach": [
+      {
+        "title": "Analysing the existing site",
+        "text": [
+          "The first step was reviewing the existing website and analysing its structure, navigation and content layout.",
+          "I paid special attention to how programmes, training information, news and membership sign-ups were presented. The analysis showed a need for clearer separation of content, a better visual hierarchy and simpler access to the most important information."
+        ],
+        "images": [
+          {
+            "src": "assets/images/cycling-school/old-news.webp",
+            "caption": "Old site: News"
+          },
+          {
+            "src": "assets/images/cycling-school/old-coaching.webp",
+            "caption": "Old site: Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/old-article.webp",
+            "caption": "Old site: blog post"
+          }
+        ],
+        "columns": 3
+      },
+      {
+        "title": "Before and after",
+        "text": [],
+        "compare": [
+          {
+            "src": "assets/images/cycling-school/old-member.webp",
+            "caption": "Before: the existing “Become a member” page"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-member.webp",
+            "caption": "After: the same page restructured in a wireframe"
+          }
+        ]
+      },
+      {
+        "title": "Wireframes",
+        "text": [
+          "Based on the analysis, I created low-fidelity wireframes for the key pages of the site.",
+          "The aim was to define the layout and order of sections before the visual design, so every page has a clear purpose and a logical flow of information. While wireframing, I focused on clarity, consistent elements and a logical order of content."
+        ],
+        "images": [
+          {
+            "src": "assets/images/cycling-school/wf-home.webp",
+            "caption": "Homepage"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-coaching.webp",
+            "caption": "Coaching KM+"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-news.webp",
+            "caption": "News"
+          },
+          {
+            "src": "assets/images/cycling-school/wf-article.webp",
+            "caption": "Blog post"
+          }
+        ],
+        "columns": 4
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Content ordered by what visitors need",
+        "problem": "The template-based site presented a large amount of information without a clear structure, which made the key content hard to find.",
+        "change": "I separated the content into clear sections and ordered them by how important they are to visitors.",
+        "why": "A clear hierarchy lets visitors scan a page and reach programmes, training and prices faster.",
+        "benefit": "Essential information is easier to find.",
+        "image": {
+          "src": "assets/images/cycling-school/home-desktop.webp",
+          "caption": "Final homepage: content in clear sections, sign-up highlighted"
+        }
+      },
+      {
+        "title": "Sign-up where it is relevant",
+        "problem": "Signing up and becoming a member were not clearly highlighted on the existing site.",
+        "change": "I highlighted programmes, prices and membership, and placed sign-up forms on the pages where visitors are most likely to need them.",
+        "why": "Someone who has just read about a programme can act straight away instead of searching for the form.",
+        "benefit": "A shorter path from information to sign-up.",
+        "image": {
+          "src": "assets/images/cycling-school/signup-mobile.webp",
+          "caption": "Final homepage and sign-up form on mobile"
+        }
+      },
+      {
+        "title": "Consistent navigation and footer",
+        "problem": "An unclear structure made it harder to move between the different parts of the site.",
+        "change": "Every page uses the same navigation and footer structure.",
+        "why": "Predictable navigation means visitors only have to learn the site once.",
+        "benefit": "Easier orientation across all pages."
+      }
+    ],
+    "solution": {
+      "text": [
+        "The final design includes the homepage with open sign-ups, the homepage and sign-up on mobile, a race calendar and a style guide."
+      ],
+      "images": [
+        {
+          "src": "assets/images/cycling-school/calendar.webp",
+          "caption": "Race calendar"
+        },
+        {
+          "src": "assets/images/cycling-school/style-guide.webp",
+          "caption": "Style guide"
+        }
+      ]
+    },
+    "reflection": [
+      "This project taught me how important it is to define a good site structure before starting the visual design. Creating wireframes helped me better understand how content organisation, navigation and user experience connect.",
+      "I focused especially on turning an existing, content-heavy template into a simpler and more logically organised structure."
+    ]
+  },
+  {
+    "slug": "paperkarma",
+    "title": "PaperKarma",
+    "types": [
+      "UX/UI Design",
+      "Web Application",
+      "Service Redesign"
+    ],
+    "hero_image": "assets/images/paperkarma/cover.webp",
+    "facts": [
+      [
+        "Type",
+        "Web application · Service redesign"
+      ],
+      [
+        "My role",
+        "UX/UI design: user flows, wireframes, interface design"
+      ],
+      [
+        "Platform",
+        "Web app, desktop and mobile"
+      ],
+      [
+        "Tools",
+        "Figma"
+      ],
+      [
+        "Year",
+        "2025"
+      ]
+    ],
+    "card": "Opting out of unwanted mail takes different steps for each sender. I mapped the flows and designed an interface that keeps every request and its status clear.",
+    "role_short": "User flows, wireframes, UI",
+    "category": "Web application",
+    "year": "2025",
+    "short": "A redesign of a web service for opting out of unwanted mail, focused on clearer request management, simpler workflows and consistent interface patterns.",
+    "overview": [
+      "PaperKarma is a digital service that lets people submit requests to stop receiving unwanted physical mail.",
+      "I mapped the user flows for the service's key features, created low-fidelity wireframes and designed the interface for desktop and mobile."
+    ],
+    "problem": [
+      "Opting out involves different steps and scenarios depending on the type of sender and the opt-out method. The challenge was to organise these features into a simple, understandable flow, so users always know what to do, what stage their request is at and which options are available to them."
+    ],
+    "approach": [
+      {
+        "title": "Mapping user flows",
+        "text": [
+          "The first part of the project was mapping user flows for the key features. Using low-fidelity wireframes and connected screens, I defined the steps people go through and considered different scenarios and possible obstacles.",
+          "The flows covered sign-in and registration with code verification, the request overview with an empty state and active and archived requests, creating a new opt-out request, opt-out methods that differ by sender type, status tracking, and account management for personal details, addresses, devices and the subscription plan."
+        ],
+        "images": [],
+        "columns": 2
+      },
+      {
+        "title": "Wireframes",
+        "text": [
+          "Based on the user flows, I created low-fidelity wireframes showing screen structure, element layout and how the individual steps connect.",
+          "The hardest part was an opt-out process that supports different types of senders while staying simple. I put special emphasis on searching for senders, choosing the right address and adapting the steps to each sender's requirements."
+        ],
+        "images": [
+          {
+            "src": "assets/images/paperkarma/wf-login-requests.webp",
+            "caption": "Sign-in, registration and the request overview, including the empty state and archived requests"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-opt-out-flow.webp",
+            "caption": "New opt-out request: searching for a sender, choosing an address and the sender-specific steps"
+          },
+          {
+            "src": "assets/images/paperkarma/wf-settings.webp",
+            "caption": "Settings: subscription plan, addresses, profile and aliases"
+          }
+        ],
+        "columns": 1
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Opt-out steps that adapt to the sender",
+        "problem": "Opting out involves different steps depending on the sender and its opt-out method.",
+        "change": "I designed the opt-out flow so its steps adapt to the sender type, including extra confirmations, choosing organisations and entering special codes, shown as numbered steps.",
+        "why": "People only go through the steps that apply to their request, and the step indicator shows where they are.",
+        "benefit": "A complex process that stays understandable.",
+        "image": {
+          "src": "assets/images/paperkarma/opt-out-steps.webp",
+          "caption": "Final opt-out flow with numbered, sender-specific steps"
+        }
+      },
+      {
+        "title": "Request status as a timeline",
+        "problem": "Users need to know what stage their request is at and what happens next.",
+        "change": "Each request shows its progress on a timeline with clearly marked steps, from created and processed to sent and unsubscribed.",
+        "why": "A timeline makes the current stage and the next one visible at a glance.",
+        "benefit": "Less uncertainty about whether a request is progressing.",
+        "image": {
+          "src": "assets/images/paperkarma/request-timeline.webp",
+          "caption": "Final request detail with a status timeline"
+        }
+      },
+      {
+        "title": "Organised requests and a guided start",
+        "problem": "A new user with no requests and a user with many need different starting points.",
+        "change": "An empty state guides new users to create their first request, active and archived requests are kept apart, and actions such as archiving a request or deleting a device ask for confirmation.",
+        "why": "Each user sees a clear next step, and destructive actions are harder to trigger by accident.",
+        "benefit": "Easier tracking and fewer accidental changes.",
+        "image": {
+          "src": "assets/images/paperkarma/requests-desktop.webp",
+          "caption": "Final request list with status labels"
+        }
+      }
+    ],
+    "solution": {
+      "text": [
+        "After defining the structure and user flows, I designed the interface for desktop and mobile. The focus was on a clear request overview, distinct status labels, consistent components and easy access to the main features."
+      ],
+      "images": [
+        {
+          "src": "assets/images/paperkarma/requests-mobile.webp",
+          "caption": "Requests and timeline on mobile"
+        },
+        {
+          "src": "assets/images/paperkarma/addresses.webp",
+          "caption": "Addresses and aliases"
+        },
+        {
+          "src": "assets/images/paperkarma/address-pricing-mobile.webp",
+          "caption": "Addresses and pricing on mobile"
+        },
+        {
+          "src": "assets/images/paperkarma/pricing.webp",
+          "caption": "Pricing"
+        }
+      ]
+    },
+    "reflection": [
+      "This project gave me a better understanding of designing more complex user flows and how different features connect within a digital product. I learned how important it is to anticipate different scenarios, communicate the status of actions clearly and design an interface that guides users through the process step by step."
+    ]
+  },
+  {
+    "slug": "zrnce",
+    "title": "Zrnce",
+    "types": [
+      "Visual Identity",
+      "Branding"
+    ],
+    "hero_image": "assets/images/zrnce/cover.webp",
+    "facts": [
+      [
+        "Type",
+        "Visual identity · Branding"
+      ],
+      [
+        "My role",
+        "Brand design"
+      ],
+      [
+        "Applications",
+        "Packaging, print, social media"
+      ],
+      [
+        "Tools",
+        "Illustrator, Photoshop, InDesign"
+      ]
+    ],
+    "card": "A visual identity for a coffee-to-go brand.",
+    "role_short": "Brand design",
+    "category": "Visual identity",
+    "year": "",
+    "short": "A visual identity for a coffee-to-go brand, applied across packaging, print and social media.",
+    "secondary": true,
+    "overview": [
+      "Zrnce is a visual identity for a coffee brand. The goal was a recognisable, visually consistent identity that reflects the brand's character and works across different communication and promotional materials.",
+      "I explored the visual direction and developed the identity concept, designed the logo and its variants, chose a typography and colour palette that fit the brand's character, developed supporting graphic elements, and applied the identity across the brand's materials."
+    ],
+    "problem": [
+      "The visual language had to be simple, recognisable and adaptable to different formats, with the logo, typography, colours and other graphic elements working together as one identity."
+    ],
+    "approach": [],
+    "decisions": [],
+    "solution": {
+      "text": [],
+      "images": [
+        {
+          "src": "assets/images/zrnce/social.webp",
+          "caption": "Instagram posts and stories"
+        },
+        {
+          "src": "assets/images/zrnce/cups.webp",
+          "caption": "Cups for three flavours"
+        },
+        {
+          "src": "assets/images/zrnce/bags.webp",
+          "caption": "Coffee bags"
+        },
+        {
+          "src": "assets/images/zrnce/billboard-red.webp",
+          "caption": "Billboard campaign"
+        },
+        {
+          "src": "assets/images/zrnce/poster-blue.webp",
+          "caption": "Poster, caramel"
+        },
+        {
+          "src": "assets/images/zrnce/billboard-green.webp",
+          "caption": "Billboard, chocolate"
+        }
+      ]
+    },
+    "reflection": [
+      "Through this project I developed my visual identity and conceptual thinking skills. I learned how important consistency across all visual elements is, and that a strong identity must be recognisable, functional and adaptable to different uses."
+    ]
+  }
+]
